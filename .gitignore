@@ -1,0 +1,5 @@
+*venv
+.env
+~$doc.docx
+~WRL1769.tmp
+doc.docx
